@@ -1,6 +1,6 @@
 # Ammar Al Dhahyani
 
-**Solutions Engineer · AI Automation Developer · Full-Stack Builder**
+**Solutions Engineer · AI Automation Developer · Full-Stack Builder**\
 Saudi Arabia · Egypt · Arabic (native) · English (fluent)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar_Al_Dhahyani-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-a-9161271b2)
